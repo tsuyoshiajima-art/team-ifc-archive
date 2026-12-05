@@ -1,0 +1,49 @@
+/* 元の TEAM IFC ホームページ（ホームページビルダー6）の見た目を再現 */
+html,body{margin:0;padding:0}
+body{background:#372304;color:#fff;font-feature-settings:"palt";font-family:"MS UI Gothic","MS PGothic","Osaka","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif}
+p{font-size:9pt}
+a{color:white;text-decoration:none}
+a:hover{color:#372304;text-decoration:underline}
+a:active{color:#fff;text-decoration:underline}
+img{max-width:100%;height:auto;border:0}
+.topbar{width:var(--bar);max-width:100%;height:30px;background-repeat:no-repeat;background-size:100% 30px;position:relative}
+.topbar .nav{position:absolute;right:8px;top:8px;white-space:nowrap}
+.topbar .nav p{margin:0}
+.page{padding:0 0 20px;max-width:800px}
+.layer{margin:0 0 0 var(--x);max-width:calc(var(--w,9999px))}
+.layer.word{background:transparent}
+.tw{max-width:100%}
+.bottombar{width:var(--bar);max-width:100%;height:15px;background-repeat:no-repeat;background-size:100% 15px;margin-top:10px}
+.sitemap-link{font-size:11px;padding:6px 10px 14px}
+.sitemap-link a{color:#ffcc66}
+/* index: 2 columns like the original */
+.home{display:flex;gap:0;align-items:flex-start;width:800px}
+.home .col{position:relative}
+.home .colL{width:400px}
+.home .colR{width:400px}
+.home2 .colL{width:560px}
+.home2 .colR{width:270px}
+.home2{width:840px}
+.home .layer{margin-left:var(--cx)}
+@media (max-width:820px){
+  .topbar{width:100%;height:auto;min-height:30px;background-size:100% 100%}
+  .topbar .nav{position:static;white-space:normal;padding:6px 8px;text-align:right;line-height:1.9}
+  .page{padding:16px 8px}
+  .layer{margin-top:14px !important}
+  .layer{margin-left:0 !important;max-width:100%}
+  .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{max-width:none}
+  table.thumbs,table.thumbs tbody,table.thumbs tr{display:block}
+  table.thumbs td{display:inline-block;border:0}
+  .home{display:flex;flex-direction:column;width:auto}
+  .home .col{display:contents}
+  .home .layer{margin-left:0}
+  .bottombar{width:100%}
+  table[width]{width:auto !important}
+  td[nowrap]{white-space:normal}
+  .layer{overflow-wrap:anywhere;word-break:break-all}
+  textarea,input,select{max-width:100%;box-sizing:border-box}
+  .word *{position:static !important;margin-left:0 !important;max-width:100% !important}
+  .word .tw *{max-width:none !important}
+  .word span,.word p{width:auto !important}
+}
